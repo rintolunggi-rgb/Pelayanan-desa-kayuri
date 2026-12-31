@@ -3,135 +3,90 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CONTOH Pelayanan Desa Kayuri v5</title>
+<title>Pelayanan Desa Kayuri</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#f4f8f4;color:#222}
-header{background:#0a6b2d;color:#fff;padding:16px;text-align:center}
-header h1{font-size:20px}
-.contoh{background:#ffc107;color:#000;font-weight:bold;text-align:center;padding:6px;font-size:13px}
+header{background:#0a6b2d;color:#fff;padding:18px;text-align:center}
+header h1{font-size:21px}
 nav{display:flex;gap:8px;overflow:auto;padding:10px;background:#fff;position:sticky;top:0}
 nav a{text-decoration:none;background:#e8f5e9;color:#0a6b2d;padding:8px 14px;border-radius:20px;font-size:13px;font-weight:bold;white-space:nowrap}
 section{padding:16px;max-width:900px;margin:auto}
 .card{background:#fff;border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.07)}
 .card h3{color:#0a6b2d;margin-bottom:8px}
 input,select,textarea{width:100%;padding:11px;border:1px solid #ddd;border-radius:8px;margin:6px 0}
-label{font-size:14px;display:block;margin:6px 0}
-label input{width:auto;margin-right:8px}
-button{width:100%;padding:12px;background:#0a6b2d;color:#fff;border:none;border-radius:8px;font-weight:bold;cursor:pointer;margin-top:6px}
+button,.tombol{display:block;width:100%;padding:13px;background:#0a6b2d;color:#fff;border:none;border-radius:8px;font-weight:bold;cursor:pointer;margin-top:8px;text-align:center;text-decoration:none}
 .btn-wa{background:#25d366;color:#000}
-.btn-kecil{width:auto;padding:7px 12px;font-size:12px;margin:4px 4px 0 0}
-.btn-abu{background:#666}.btn-kuning{background:#ffc107;color:#000}.btn-merah{background:#c62828}
-.kode{background:#e8f5e9;border:2px dashed #0a6b2d;border-radius:10px;padding:12px;text-align:center;font-size:17px;font-weight:bold;margin-top:10px;display:none}
 .badge{background:#ffc107;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:bold}
-.habis{background:#c62828;color:#fff}
 table{width:100%;border-collapse:collapse;font-size:13px}
-td,th{border:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}
+td,th{border:1px solid #ddd;padding:8px;text-align:left}
 th{background:#0a6b2d;color:#fff}
-.stat{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;text-align:center}
-.stat div{background:#e8f5e9;border-radius:10px;padding:12px}
-.stat b{font-size:22px;color:#0a6b2d;display:block}
-.bar{background:#e0e0e0;border-radius:20px;height:16px}
-.bar div{background:#0a6b2d;border-radius:20px;height:16px}
-.soal{border-bottom:1px solid #eee;padding:10px 0}
-.soal p{font-weight:bold;margin-bottom:4px}
-.soal label{display:inline-block;margin-right:12px}
-#panelKades{display:none}
 footer{background:#0a2e18;color:#fff;text-align:center;padding:18px;font-size:13px}
 </style>
 </head>
 <body>
-<div class="contoh">CONTOH / DEMO v5 - BELUM RESMI - DATA & ANGKA CONTOH</div>
-<header><h1>🏡 PELAYANAN DESA KAYURI</h1><p>Kantor Desa & BUMDes Cahaya Yuri Jaya</p></header>
+<header><h1>🏡 PELAYANAN DESA KAYURI</h1><p>Kantor Desa &amp; BUMDes Cahaya Yuri Jaya</p></header>
 <nav>
 <a href="#jadwal">Jadwal</a><a href="#surat">Ajukan Surat</a><a href="#lacak">Lacak</a>
-<a href="#transparansi">Dana & Bantuan</a><a href="#bumdes">BUMDes</a>
-<a href="#alsintan">Alsintan</a><a href="#umkm">UMKM & Harga Tani</a>
-<a href="#pengaduan">Pengaduan</a><a href="#survei">Survei Kepuasan</a><a href="#kades">Kepala Desa</a>
+<a href="#transparansi">Dana &amp; Bantuan</a><a href="#bumdes">BUMDes</a>
+<a href="#alsintan">Alsintan</a><a href="#umkm">UMKM &amp; Harga Tani</a>
+<a href="#pengaduan">Pengaduan</a><a href="#survei">Survei Kepuasan</a>
 </nav>
 
-<section id="jadwal">
-<div class="card"><h3>📢 Pengumuman & Jadwal Layanan</h3>
+<section id="jadwal"><div class="card">
+<h3>📢 Pengumuman &amp; Jadwal Layanan</h3>
 <table>
-<tr><th>Layanan</th><th>Hari & Jam</th></tr>
+<tr><th>Layanan</th><th>Hari &amp; Jam</th></tr>
 <tr><td>Surat-menyurat</td><td>Senin - Jumat, 08.00 - 14.00 WITA</td></tr>
 <tr><td>Posyandu</td><td>Senin pertama tiap bulan, 08.00, Balai Desa</td></tr>
-<tr><td>Pembagian bantuan</td><td>Sesuai pengumuman, bawa KTP & KK asli</td></tr>
+<tr><td>Pembagian bantuan</td><td>Sesuai pengumuman, bawa KTP &amp; KK asli</td></tr>
 <tr><td>BUMDes</td><td>Senin - Sabtu, 08.00 - 15.00 WITA</td></tr>
 </table>
-<p style="margin-top:8px"><span class="badge">CONTOH</span> Surat lengkap selesai target 1 hari kerja. Status Selesai silakan ambil di kantor desa, bawa KTP asli.</p>
-</div>
-</section>
+<p style="margin-top:8px">Pengajuan surat bisa diisi dari HP kapan saja. Petugas memproses pada jam layanan. Surat selesai diambil di kantor desa, bawa KTP asli.</p>
+</div></section>
 
-<section id="surat">
-<div class="card"><h3>✍️ Ajukan Surat dari HP</h3>
-<input id="nama" placeholder="Nama lengkap">
-<input id="wa" placeholder="Nomor WhatsApp aktif, contoh 0813xxxxxxx">
-<select id="jenis" onchange="tampilBerkas()">
-<option>Surat Domisili</option>
-<option>Keterangan Usaha</option>
-<option>Keterangan Tidak Mampu</option>
-<option>Pembuatan KTP Baru</option>
-<option>Penggantian KTP Hilang / Rusak</option>
-<option>Perubahan KK: Tambah Anggota Baru Lahir</option>
-<option>Perubahan KK: Berumah Tangga Baru</option>
-<option>Perubahan KK: Kurang Anggota karena Kematian</option>
-<option>Perubahan KK: Pindah Datang</option>
-<option>Surat Kelahiran</option>
-<option>Surat Kematian</option>
-<option>Surat Pindah Keluar</option>
-</select>
-<textarea id="keperluan" placeholder="Keperluan surat untuk apa. Contoh perubahan KK: nama anak yang baru lahir dan tanggal lahirnya"></textarea>
-<p><b>Cek berkas yang sudah siap:</b></p>
-<div id="daftarBerkas"></div>
-<button onclick="ajukan()">Kirim Pengajuan</button>
-<div class="kode" id="hasilKode"></div>
-<p style="font-size:12px;margin-top:8px">Nomor KTP/KK tidak diminta di contoh ini. Di versi resmi data warga hanya dilihat perangkat desa yang ditunjuk. Pengajuan di luar jam layanan diproses besok jam layanan.</p>
-</div>
-</section>
+<section id="surat"><div class="card">
+<h3>✍️ Ajukan Surat dari HP</h3>
+<p>Tekan tombol hijau di bawah, isi nama, nomor WhatsApp, dusun, jenis surat, dan keperluan, lalu tekan Kirim.</p>
+<p style="margin-top:8px">Sesudah terkirim, petugas desa mengirim bukti nomor pengajuan ke WhatsApp Anda, contoh P001. Simpan nomor itu untuk bertanya status surat.</p>
+<a class="tombol" href="https://docs.google.com/forms/d/e/1FAIpQLScmCpZXX68v_ovlIb-xPlGAc3oj6yif50XwTzD3FJtOs3140w/viewform?usp=header" target="_blank">Isi Formulir Pengajuan Surat</a>
+<p style="font-size:12px;margin-top:8px">Siapkan KK dan KTP. Petugas akan menghubungi lewat WhatsApp kalau berkas kurang.</p>
+</div></section>
 
-<section id="lacak">
-<div class="card"><h3>🔎 Lacak Surat Saya</h3>
-<input id="kodeLacak" placeholder="Masukkan kode, contoh: KYR-1234">
-<button onclick="lacak()">Lacak</button>
-<p id="hasilLacak" style="margin-top:10px"></p>
-<div id="nilaiPuas" style="display:none">
-<p style="margin-top:10px"><b>Pelayanannya bagaimana?</b></p>
-<button class="btn-kecil" onclick="nilai('Puas')">😊 Puas</button>
-<button class="btn-kecil btn-merah" onclick="nilai('Tidak puas')">😞 Tidak Puas</button>
-</div>
-</div>
-</section>
+<section id="lacak"><div class="card">
+<h3>🔎 Lacak Surat Saya</h3>
+<p>Status surat ditanyakan ke petugas desa lewat WhatsApp, sebutkan nomor pengajuan Anda, contoh P001, dan nama lengkap.</p>
+<p style="margin-top:8px">Kalau surat sudah selesai, petugas mengirim pesan WhatsApp: silakan ambil di kantor desa, bawa KTP asli.</p>
+</div></section>
 
-<section id="transparansi">
-<div class="card"><h3>🔍 Transparansi Dana Desa</h3>
-<p><span class="badge">ANGKA CONTOH</span> Bukan angka asli Desa Kayuri. Angka resmi diisi perangkat desa sesudah ada izin Kepala Desa.</p>
-<div id="daftarDana" style="margin-top:10px"></div>
+<section id="transparansi"><div class="card">
+<h3>🔍 Transparansi Dana Desa</h3>
+<p><span class="badge">ANGKA CONTOH</span> Angka resmi diisi perangkat desa sesudah ada izin Kepala Desa.</p>
 </div>
-<div class="card"><h3>🤲 Info Bantuan</h3>
+<div class="card">
+<h3>🤲 Info Bantuan</h3>
 <table>
-<tr><th>Bantuan</th><th>Jadwal & Syarat</th><th>Penerima</th></tr>
-<tr><td>BLT Dana Desa</td><td>Sesuai pengumuman, bawa KTP & KK asli</td><td><span class="badge">CONTOH</span> 00 KK</td></tr>
-<tr><td>Bantuan Pangan</td><td>Di balai desa, bawa KTP asli</td><td><span class="badge">CONTOH</span> 00 KK</td></tr>
-<tr><td>Posyandu & PMT</td><td>Senin pertama tiap bulan</td><td>Balita & ibu hamil</td></tr>
+<tr><th>Bantuan</th><th>Jadwal &amp; Syarat</th></tr>
+<tr><td>BLT Dana Desa</td><td>Sesuai pengumuman, bawa KTP &amp; KK asli</td></tr>
+<tr><td>Bantuan Pangan</td><td>Di balai desa, bawa KTP asli</td></tr>
+<tr><td>Posyandu &amp; PMT</td><td>Senin pertama tiap bulan</td></tr>
 </table>
-<p style="font-size:12px;margin-top:8px">Nama penerima tidak ditampilkan di contoh ini. Warga yang mau bertanya soal bantuan silakan ke kantor desa membawa KTP.</p>
-</div>
-</section>
+</div></section>
 
-<section id="bumdes">
-<div class="card"><h3>🌾 BUMDes Cahaya Yuri Jaya: Stok & Harga</h3>
-<div id="daftarProduk"></div>
-<select id="produk"></select>
+<section id="bumdes"><div class="card">
+<h3>🌾 BUMDes Cahaya Yuri Jaya</h3>
+<p>Produk: beras, beras jagung, dedak padi, dedak jagung, pupuk, telur. Harga dan stok tanya langsung ke pengurus BUMDes.</p>
+<select id="produk">
+<option>Beras 10 Kg</option><option>Beras Jagung 10 Kg</option>
+<option>Dedak Padi 1 Karung</option><option>Dedak Jagung 1 Karung</option>
+<option>Pupuk 1 Sak</option><option>Telur 1 Rak</option>
+</select>
 <input id="jumlah" type="number" value="1" min="1">
 <button class="btn-wa" onclick="pesanBUMDes()">Pesan Lewat WhatsApp BUMDes</button>
-</div>
-</section>
+</div></section>
 
-<section id="alsintan">
-<div class="card"><h3>🚜 Booking Sewa Alsintan & Angkutan</h3>
-<p><b>Jadwal yang sudah terisi:</b></p>
-<div id="jadwalAlat"><p>Belum ada booking contoh.</p></div>
+<section id="alsintan"><div class="card">
+<h3>🚜 Booking Sewa Alsintan &amp; Angkutan</h3>
 <select id="alat">
 <option>Traktor</option><option>Mesin Perontok Padi</option><option>Pompa Air</option>
 <option>Mesin Giling Jagung</option><option>Jasa Angkutan</option>
@@ -139,365 +94,47 @@ footer{background:#0a2e18;color:#fff;text-align:center;padding:18px;font-size:13
 <input id="tanggal" type="date">
 <input id="lokasi" placeholder="Lokasi sawah / tujuan angkutan">
 <button class="btn-wa" onclick="booking()">Booking Lewat WhatsApp</button>
-</div>
-</section>
+</div></section>
 
-<section id="umkm">
-<div class="card"><h3>🌾 Harga Hasil Tani Kayuri Hari Ini</h3>
-<div id="daftarHargaTani"></div>
-<p style="font-size:12px;margin-top:8px">Harga contoh. Di versi resmi diisi pengurus BUMDes tiap pagi, jadi petani tahu harga sebelum menjual.</p>
-</div>
-<div class="card"><h3>🏪 UMKM Desa Kayuri</h3>
-<div id="daftarUMKM"></div>
-<button class="btn-wa" onclick="daftarUMKM()">Daftarkan UMKM Saya Lewat WhatsApp</button>
-</div>
-</section>
+<section id="umkm"><div class="card">
+<h3>🌾 Harga Hasil Tani &amp; UMKM Kayuri</h3>
+<p>Harga gabah, jagung pipil, beras, telur, dan dedak diumumkan pengurus BUMDes. UMKM desa bisa didaftarkan lewat WhatsApp BUMDes: nama usaha, jualan apa, nomor WhatsApp.</p>
+<button class="btn-wa" onclick="daftarUMKM()">Daftarkan UMKM Saya</button>
+</div></section>
 
-<section id="pengaduan">
-<div class="card"><h3>🛠️ Pengaduan Warga</h3>
+<section id="pengaduan"><div class="card">
+<h3>🛠️ Pengaduan Warga</h3>
 <input id="namaAduan" placeholder="Nama lengkap">
 <select id="kategori">
 <option>Jalan rusak</option><option>Lampu jalan mati</option><option>Air bersih</option>
 <option>Keamanan</option><option>Lainnya</option>
 </select>
 <textarea id="isiAduan" placeholder="Tulis lokasi dan keluhannya"></textarea>
-<button onclick="aduan()">Kirim Pengaduan</button>
-<p id="hasilAduan" style="margin-top:10px"></p>
-</div>
-</section>
+<button class="btn-wa" onclick="aduan()">Kirim Pengaduan Lewat WhatsApp</button>
+</div></section>
 
-<section id="survei">
-<div class="card"><h3>🗳️ Survei Kepuasan Masyarakat</h3>
-<p>Tanpa nama, jawab sejujurnya. Satu KK satu suara. Warga hanya melihat ringkasan hasilnya, rincian lengkapnya hanya dilihat Kepala Desa untuk bahan perbaikan.</p>
-<div class="stat" style="margin:12px 0">
-<div><b id="ringkasPuas">-</b>Warga Puas</div>
-<div><b id="ringkasIsi">0</b>KK Mengisi</div>
-<div><b>6 Bln</b>Sekali Survei</div>
-</div>
-<select id="dusun">
-<option>Dusun 1</option><option>Dusun 2</option><option>Dusun 3</option><option>Dusun 4</option>
-</select>
-<input id="kodeKK" placeholder="Kode KK dari kantor desa (contoh: KK-001)">
-<div id="daftarSoal"></div>
-<textarea id="komentarSurvei" placeholder="Saran untuk Kepala Desa dan perangkat desa (tanpa nama)"></textarea>
-<button onclick="kirimSurvei()">Kirim Survei Tanpa Nama</button>
-<p id="hasilSurvei" style="margin-top:10px"></p>
-</div>
-</section>
+<section id="survei"><div class="card">
+<h3>🗳️ Survei Kepuasan Masyarakat</h3>
+<p>Survei tanpa nama diadakan berkala oleh kantor desa. Warga melihat ringkasan hasilnya, rincian lengkapnya untuk bahan perbaikan perangkat desa.</p>
+</div></section>
 
-<section id="kades">
-<div class="card"><h3>👤 Halaman Kepala Desa & Pengurus BUMDes</h3>
-<p style="font-size:13px">Khusus demo, tanpa password asli. Versi resmi: Kasi Pelayanan menerima dan memproses, Kasi Pemerintahan memeriksa KK/KTP, Sekdes pegang register dan arsip, Kepala Desa tanda tangan dan mengawasi, BUMDes hanya urusan usaha. Rincian survei kepuasan hanya tampil di halaman ini.</p>
-<button class="btn-kuning" id="btnMasuk" onclick="masukKades()">Masuk Demo</button>
-<div id="panelKades">
-<div class="stat" style="margin:12px 0">
-<div><b id="statMasuk">0</b>Pengajuan</div>
-<div><b id="statProses">0</b>Diproses</div>
-<div><b id="statSelesai">0</b>Selesai</div>
-</div>
-<p id="statPuas" style="font-weight:bold"></p>
-<h3 style="margin-top:12px">📊 Rapor Pelayanan & Kepuasan (Khusus Kepala Desa)</h3>
-<div id="raporKades"></div>
-<h3 style="margin-top:12px">📥 Daftar Pengajuan Surat</h3>
-<div id="daftarSurat"></div>
-<h3 style="margin-top:16px">🛠️ Daftar Pengaduan</h3>
-<div id="daftarAduan"></div>
-<h3 style="margin-top:16px">🌾 Ubah Stok BUMDes</h3>
-<div id="ubahStok"></div>
-<button class="btn-abu" onclick="keluarKades()">Keluar dari Demo</button>
-<button class="btn-abu" onclick="hapusContoh()">Hapus Semua Data Contoh</button>
-</div>
-</div>
-</section>
-
-<footer>CONTOH Aplikasi Pelayanan Desa Kayuri v5<br>Kayuri Taat Pajak, Kayuri Maju!</footer>
+<footer>Pelayanan Desa Kayuri<br>Kayuri Taat Pajak, Kayuri Maju!</footer>
 
 <script>
 const WA_BUMDES="6281327958306";
-let pengajuan=JSON.parse(localStorage.getItem("contohKayuri")||"{}");
-let pengaduan=JSON.parse(localStorage.getItem("aduanKayuri")||"[]");
-let bookingAlat=JSON.parse(localStorage.getItem("bookingKayuri")||"[]");
-let penilaian=JSON.parse(localStorage.getItem("nilaiKayuri")||"[]");
-let survei=JSON.parse(localStorage.getItem("surveiKayuri")||"[]");
-let produk=JSON.parse(localStorage.getItem("stokKayuri")||"null")||[
-{nama:"Beras 10 Kg",harga:0,stok:20},{nama:"Beras Jagung 10 Kg",harga:0,stok:15},
-{nama:"Dedak Padi 1 Karung",harga:0,stok:10},{nama:"Dedak Jagung 1 Karung",harga:0,stok:8},
-{nama:"Pupuk 1 Sak",harga:0,stok:0},{nama:"Telur 1 Rak",harga:0,stok:12}];
-let danaDesa=[
- {nama:"Pembangunan jalan desa",anggaran:100,terpakai:65},
- {nama:"Posyandu & kesehatan",anggaran:100,terpakai:80},
- {nama:"Bantuan warga kurang mampu",anggaran:100,terpakai:90},
- {nama:"Pertanian & alsintan",anggaran:100,terpakai:40},
- {nama:"Operasional kantor desa",anggaran:100,terpakai:55}];
-let hargaTani=[
- {nama:"Gabah kering / kg",harga:0,arah:"tetap"},
- {nama:"Jagung pipil / kg",harga:0,arah:"naik"},
- {nama:"Beras / kg",harga:0,arah:"tetap"},
- {nama:"Telur / rak",harga:0,arah:"naik"},
- {nama:"Dedak / karung",harga:0,arah:"turun"}];
-let umkmKayuri=[
- {nama:"BUMDes Cahaya Yuri Jaya",usaha:"Beras, pupuk, telur, alsintan, angkutan",wa:WA_BUMDES},
- {nama:"CONTOH Warung Ibu A",usaha:"Sembako",wa:""},
- {nama:"CONTOH Bengkel Bapak B",usaha:"Servis motor & alsintan",wa:""},
- {nama:"CONTOH Penjahit Ibu C",usaha:"Jahit pakaian & seragam",wa:""}];
-let syaratSurat={
-"Surat Domisili":["KTP","KK","Pengantar RT/RW"],
-"Keterangan Usaha":["KTP","KK","Foto usaha"],
-"Keterangan Tidak Mampu":["KTP","KK","Pengantar RT/RW"],
-"Pembuatan KTP Baru":["KK","Pengantar RT/RW"],
-"Penggantian KTP Hilang / Rusak":["KK","Surat kehilangan dari polisi / KTP rusak"],
-"Perubahan KK: Tambah Anggota Baru Lahir":["KK lama","Surat lahir dari Puskesmas","KTP orang tua"],
-"Perubahan KK: Berumah Tangga Baru":["KK lama","KTP"],
-"Perubahan KK: Kurang Anggota karena Kematian":["KK lama","Surat kematian","KTP almarhum/almarhumah"],
-"Perubahan KK: Pindah Datang":["Surat pindah dari desa asal","KK asal","KTP"],
-"Surat Kelahiran":["Surat lahir dari Puskesmas","KK","KTP orang tua"],
-"Surat Kematian":["KK","KTP almarhum/almarhumah","Pengantar RT/RW"],
-"Surat Pindah Keluar":["KK","KTP","Alamat tujuan pindah"]};
-let soalSurvei=[
-"Pelayanan kantor desa cepat dan ramah",
-"Pembagian bantuan dirasa adil",
-"Pembangunan desa dirasakan manfaatnya (jalan, air, lampu)",
-"Kepala Desa mudah ditemui dan mendengar keluhan warga",
-"Informasi dana desa terbuka",
-"Secara umum puas dengan kepemimpinan Kepala Desa"];
-function simpan(){
- localStorage.setItem("contohKayuri",JSON.stringify(pengajuan));
- localStorage.setItem("aduanKayuri",JSON.stringify(pengaduan));
- localStorage.setItem("bookingKayuri",JSON.stringify(bookingAlat));
- localStorage.setItem("nilaiKayuri",JSON.stringify(penilaian));
- localStorage.setItem("surveiKayuri",JSON.stringify(survei));
- localStorage.setItem("stokKayuri",JSON.stringify(produk));
-}
-function rp(n){return n?"Rp "+Number(n).toLocaleString("id-ID"):"Harga tanya BUMDes";}
-function tampilBerkas(){
- let jenis=document.getElementById("jenis").value;
- let daftar=syaratSurat[jenis]||["KTP","KK","Pengantar RT/RW"];
- document.getElementById("daftarBerkas").innerHTML=daftar.map(b=>
-  "<label><input type='checkbox' class='berkas' value='"+b+"'>"+b+"</label>").join("");
-}
-function tampilProduk(){
- let html="<table><tr><th>Produk</th><th>Harga</th><th>Stok</th></tr>",opt="";
- produk.forEach(p=>{
-  html+="<tr><td>"+p.nama+"</td><td>"+rp(p.harga)+"</td><td>"+
-   (p.stok>0?p.stok:"<span class='badge habis'>Habis</span>")+"</td></tr>";
-  if(p.stok>0)opt+="<option>"+p.nama+"</option>";
- });
- document.getElementById("daftarProduk").innerHTML=html+"</table>";
- document.getElementById("produk").innerHTML=opt||"<option>Semua stok habis</option>";
- document.getElementById("jadwalAlat").innerHTML=bookingAlat.length?
-  bookingAlat.map(b=>"<p>• <b>"+b.alat+"</b> - "+b.tanggal+" - "+b.lokasi+"</p>").join(""):
-  "<p>Belum ada booking contoh.</p>";
-}
-function tampilTransparansi(){
- document.getElementById("daftarDana").innerHTML=danaDesa.map(d=>{
-  let persen=Math.round(d.terpakai/d.anggaran*100);
-  return "<p style='margin:10px 0 4px'><b>"+d.nama+"</b> - terpakai "+persen+"% <span class='badge'>CONTOH</span></p>"+
-  "<div class='bar'><div style='width:"+persen+"%'></div></div>";
- }).join("");
- document.getElementById("daftarHargaTani").innerHTML=
-  "<table><tr><th>Hasil Tani</th><th>Harga</th><th>Arah</th></tr>"+
-  hargaTani.map(h=>"<tr><td>"+h.nama+"</td><td>"+rp(h.harga)+"</td><td>"+
-   (h.arah==="naik"?"⬆️ Naik":h.arah==="turun"?"⬇️ Turun":"➡️ Tetap")+"</td></tr>").join("")+"</table>";
- document.getElementById("daftarUMKM").innerHTML=umkmKayuri.map(u=>
-  "<p style='border-bottom:1px solid #eee;padding:8px 0'><b>"+u.nama+"</b><br>"+u.usaha+
-  (u.wa?"<br><a href='https://wa.me/"+u.wa+"' target='_blank'>Chat WhatsApp</a>":"")+"</p>").join("");
-}
-function tampilSoal(){
- let pilihan=["Sangat Puas","Puas","Kurang Puas","Tidak Puas"];
- document.getElementById("daftarSoal").innerHTML=soalSurvei.map((s,i)=>
-  "<div class='soal'><p>"+(i+1)+". "+s+"</p>"+
-  pilihan.map((p,j)=>"<label><input type='radio' name='soal"+i+"' value='"+(4-j)+"'>"+p+"</label>").join("")+
-  "</div>").join("");
- ringkasanSurvei();
-}
-function persenPuas(daftar){
- if(!daftar.length)return null;
- let total=0,jumlah=0;
- daftar.forEach(s=>s.jawaban.forEach(j=>{jumlah++;if(j>=3)total++;}));
- return Math.round(total/jumlah*100);
-}
-function ringkasanSurvei(){
- let p=persenPuas(survei);
- document.getElementById("ringkasPuas").innerText=p===null?"-":p+"%";
- document.getElementById("ringkasIsi").innerText=survei.length;
-}
-function kirimSurvei(){
- let kode=document.getElementById("kodeKK").value.trim().toUpperCase();
- if(!kode){alert("Isi kode KK dulu");return;}
- if(survei.some(s=>s.kode===kode)){alert("Kode KK ini sudah mengisi survei. Satu KK satu suara.");return;}
- let jawaban=[];
- for(let i=0;i<soalSurvei.length;i++){
-  let dipilih=document.querySelector("input[name='soal"+i+"']:checked");
-  if(!dipilih){alert("Pertanyaan nomor "+(i+1)+" belum dijawab");return;}
-  jawaban.push(Number(dipilih.value));
- }
- survei.push({kode:kode,dusun:document.getElementById("dusun").value,
-  jawaban:jawaban,komentar:document.getElementById("komentarSurvei").value.trim()});
- simpan();ringkasanSurvei();
- document.getElementById("hasilSurvei").innerText=
-  "✅ Terima kasih, survei tanpa nama tercatat. Ringkasannya tampil di atas, rinciannya hanya dilihat Kepala Desa.";
-}
-function daftarUMKM(){
- window.open("https://wa.me/"+WA_BUMDES+"?text="+
-  encodeURIComponent("Halo, saya mau daftarkan UMKM saya di aplikasi Desa Kayuri. Nama usaha: , jualan: , nomor WA: "),"_blank");
-}
-function ajukan(){
- let n=document.getElementById("nama").value.trim();
- if(!n){alert("Isi nama dulu");return;}
- let siap=[...document.querySelectorAll(".berkas:checked")].map(c=>c.value);
- let lengkap=siap.length===document.querySelectorAll(".berkas").length;
- let kode="KYR-"+Math.floor(1000+Math.random()*9000);
- let antrean=Object.keys(pengajuan).length+1;
- pengajuan[kode]={nama:n,wa:document.getElementById("wa").value,
-  jenis:document.getElementById("jenis").value,
-  keperluan:document.getElementById("keperluan").value,
-  berkas:siap.join(", ")||"Belum ada",antrean:antrean,
-  status:lengkap?"Diterima":"Kurang Berkas"};
- simpan();
- let h=document.getElementById("hasilKode");h.style.display="block";
- h.innerHTML="Kode pelacakan: "+kode+"<br>Nomor antrean hari ini: "+antrean+
-  (lengkap?"<br><small>Berkas lengkap, menunggu diperiksa perangkat desa</small>":
-   "<br><small>Berkas belum lengkap, lihat daftar centang di atas</small>");
-}
-function lacak(){
- let k=document.getElementById("kodeLacak").value.trim().toUpperCase();
- let d=pengajuan[k];
- document.getElementById("hasilLacak").innerText=d?
-  d.nama+" - "+d.jenis+" - Antrean "+d.antrean+" - Status: "+d.status+
-  (d.status==="Selesai"?" - Silakan ambil di kantor desa, bawa KTP asli":
-   d.status==="Kurang Berkas"?" - Lengkapi berkas sesuai daftar syarat suratnya":""):
-  "Kode tidak ditemukan di contoh ini.";
- document.getElementById("nilaiPuas").style.display=(d&&d.status==="Selesai")?"block":"none";
-}
-function nilai(v){penilaian.push(v);simpan();alert("Terima kasih, penilaian contoh tercatat: "+v);}
-function pesanBUMDes(){
- let p=document.getElementById("produk").value,j=document.getElementById("jumlah").value;
- window.open("https://wa.me/"+WA_BUMDES+"?text="+encodeURIComponent("Halo BUMDes Cahaya Yuri Jaya, saya mau pesan "+p+" x "+j),"_blank");
-}
+function kirimWA(pesan){window.open("https://wa.me/"+WA_BUMDES+"?text="+encodeURIComponent(pesan),"_blank");}
+function pesanBUMDes(){kirimWA("Halo BUMDes Cahaya Yuri Jaya, saya mau pesan "+document.getElementById("produk").value+" x "+document.getElementById("jumlah").value);}
 function booking(){
- let a=document.getElementById("alat").value,t=document.getElementById("tanggal").value,
-     l=document.getElementById("lokasi").value;
+ let t=document.getElementById("tanggal").value;
  if(!t){alert("Pilih tanggal dulu");return;}
- if(bookingAlat.some(b=>b.alat===a&&b.tanggal===t)){alert(a+" tanggal "+t+" sudah dibooking, pilih tanggal lain");return;}
- bookingAlat.push({alat:a,tanggal:t,lokasi:l});simpan();tampilProduk();
- window.open("https://wa.me/"+WA_BUMDES+"?text="+encodeURIComponent("Halo BUMDes, saya mau booking "+a+" tanggal "+t+", lokasi: "+l),"_blank");
+ kirimWA("Halo BUMDes, saya mau booking "+document.getElementById("alat").value+" tanggal "+t+", lokasi: "+document.getElementById("lokasi").value);
 }
+function daftarUMKM(){kirimWA("Halo, saya mau daftarkan UMKM saya di aplikasi Desa Kayuri. Nama usaha: , jualan: , nomor WA: ");}
 function aduan(){
  let n=document.getElementById("namaAduan").value.trim(),isi=document.getElementById("isiAduan").value.trim();
  if(!n||!isi){alert("Isi nama dan pengaduannya dulu");return;}
- pengaduan.push({nama:n,kategori:document.getElementById("kategori").value,isi:isi,status:"Diterima"});
- simpan();document.getElementById("hasilAduan").innerText="✅ Pengaduan contoh diterima, masuk ke halaman Kepala Desa.";
+ kirimWA("Pengaduan warga Desa Kayuri. Nama: "+n+". Kategori: "+document.getElementById("kategori").value+". Isi: "+isi);
 }
-function masukKades(){document.getElementById("panelKades").style.display="block";
- document.getElementById("btnMasuk").style.display="none";tampilKades();}
-function keluarKades(){document.getElementById("panelKades").style.display="none";
- document.getElementById("btnMasuk").style.display="block";}
-function ubahStatus(k,s){pengajuan[k].status=s;simpan();tampilKades();}
-function waWarga(k){
- let d=pengajuan[k],nomor=(d.wa||"").replace(/\D/g,"");
- if(nomor.startsWith("0"))nomor="62"+nomor.slice(1);
- if(!nomor){alert("Nomor WhatsApp warga kosong");return;}
- let pesan="Halo "+d.nama+", pengajuan "+d.jenis+" kode "+k+" statusnya: "+d.status+
-  (d.status==="Selesai"?". Silakan ambil di kantor desa, bawa KTP asli. Terima kasih.":".");
- window.open("https://wa.me/"+nomor+"?text="+encodeURIComponent(pesan),"_blank");
-}
-function cetakSurat(k){
- let d=pengajuan[k];
- let tanggal=new Date().toLocaleDateString("id-ID",{day:"numeric",month:"long",year:"numeric"});
- let w=window.open("","_blank");
- w.document.write(
- "<html><head><title>"+d.jenis+" - "+k+"</title>"+
- "<style>body{font-family:Arial;padding:40px;line-height:1.6}"+
- ".kop{text-align:center;border-bottom:3px double #000;padding-bottom:10px}"+
- ".contoh{color:#c62828;font-weight:bold;text-align:center;border:2px dashed #c62828;padding:6px;margin:14px 0}"+
- "table{margin:16px 0}td{padding:3px 14px 3px 0;vertical-align:top}"+
- ".ttd{float:right;text-align:center;margin-top:40px}</style></head><body>"+
- "<div class='kop'><b>PEMERINTAH DESA KAYURI</b><br>Kantor Desa Kayuri<br>Kayuri Taat Pajak, Kayuri Maju!</div>"+
- "<div class='contoh'>CONTOH / DEMO - BUKAN SURAT RESMI</div>"+
- "<h3 style='text-align:center;text-decoration:underline'>"+d.jenis.toUpperCase()+"</h3>"+
- "<p style='text-align:center'>Nomor: "+k+"/SK/DESA-KAYURI/2026</p>"+
- "<p>Yang bertanda tangan di bawah ini, Kepala Desa Kayuri, menerangkan bahwa:</p>"+
- "<table><tr><td>Nama</td><td>: <b>"+d.nama+"</b></td></tr>"+
- "<tr><td>Nomor WhatsApp</td><td>: "+(d.wa||"-")+"</td></tr>"+
- "<tr><td>Kode pengajuan</td><td>: "+k+" (antrean "+d.antrean+")</td></tr></table>"+
- "<p>Menerangkan bahwa nama tersebut di atas adalah warga Desa Kayuri. "+
- "Surat ini dibuat untuk keperluan: "+(d.keperluan||"-")+". "+
- "Berkas yang dilampirkan: "+d.berkas+".</p>"+
- "<p>Demikian surat keterangan ini dibuat untuk dipergunakan sebagaimana mestinya.</p>"+
- "<div class='ttd'>Kayuri, "+tanggal+"<br>Kepala Desa Kayuri<br><br><br><br>"+
- "( .............................. )</div>"+
- "<script>window.print()<\/script></body></html>");
- w.document.close();
-}
-function ubahStokProduk(i,delta){produk[i].stok=Math.max(0,produk[i].stok+delta);
- simpan();tampilProduk();tampilKades();}
-function tampilRapor(){
- let kunci=Object.keys(pengajuan);
- let selesai=kunci.filter(k=>pengajuan[k].status==="Selesai").length;
- let html="<table><tr><th>Ukuran Kinerja</th><th>Hasil Contoh</th></tr>"+
- "<tr><td>Pengajuan surat selesai</td><td>"+selesai+" dari "+kunci.length+"</td></tr>"+
- "<tr><td>Pengaduan masuk</td><td>"+pengaduan.length+"</td></tr>"+
- "<tr><td>Penilaian sesudah surat selesai</td><td>"+
-  penilaian.filter(v=>v==="Puas").length+" puas, "+
-  penilaian.filter(v=>v!=="Puas").length+" tidak puas</td></tr>"+
- "<tr><td>Survei kepuasan terisi</td><td>"+survei.length+" KK</td></tr></table>";
- if(survei.length){
-  html+="<p style='margin:12px 0 4px'><b>Rincian survei per pertanyaan (% puas):</b></p>";
-  soalSurvei.forEach((s,i)=>{
-   let puas=survei.filter(x=>x.jawaban[i]>=3).length;
-   let persen=Math.round(puas/survei.length*100);
-   html+="<p style='margin:8px 0 4px'>"+s+" - <b>"+persen+"%</b></p>"+
-    "<div class='bar'><div style='width:"+persen+"%'></div></div>";
-  });
-  html+="<p style='margin:12px 0 4px'><b>Per dusun:</b></p>";
-  ["Dusun 1","Dusun 2","Dusun 3","Dusun 4"].forEach(d=>{
-   let daftar=survei.filter(x=>x.dusun===d);
-   if(daftar.length)html+="<p>• "+d+": "+daftar.length+" KK, "+persenPuas(daftar)+"% puas</p>";
-  });
-  let komentar=survei.filter(x=>x.komentar);
-  if(komentar.length)html+="<p style='margin:12px 0 4px'><b>Saran warga tanpa nama:</b></p>"+
-   komentar.map(x=>"<p>• ("+x.dusun+") "+x.komentar+"</p>").join("");
- }else{
-  html+="<p style='margin-top:10px'>Belum ada survei contoh. Isi survei di menu Survei Kepuasan, rinciannya tampil di sini saja.</p>";
- }
- document.getElementById("raporKades").innerHTML=html;
-}
-function tampilKades(){
- let kunci=Object.keys(pengajuan);
- document.getElementById("statMasuk").innerText=kunci.length;
- document.getElementById("statProses").innerText=kunci.filter(k=>pengajuan[k].status==="Diproses").length;
- document.getElementById("statSelesai").innerText=kunci.filter(k=>pengajuan[k].status==="Selesai").length;
- document.getElementById("statPuas").innerText="Penilaian warga: "+
-  penilaian.filter(v=>v==="Puas").length+" puas, "+
-  penilaian.filter(v=>v!=="Puas").length+" tidak puas";
- tampilRapor();
- document.getElementById("daftarSurat").innerHTML=kunci.length?
-  "<table><tr><th>Warga</th><th>Surat & Berkas</th><th>Status & Aksi</th></tr>"+
-  kunci.map(k=>{let d=pengajuan[k];
-   return "<tr><td><b>"+k+"</b><br>"+d.nama+"<br>"+(d.wa||"")+"<br>Antrean "+d.antrean+"</td>"+
-   "<td>"+d.jenis+"<br><small>"+(d.keperluan||"")+"<br>Berkas: "+d.berkas+"</small></td>"+
-   "<td><span class='badge'>"+d.status+"</span><br>"+
-   "<button class='btn-kecil btn-merah' onclick=\"ubahStatus('"+k+"','Kurang Berkas')\">Kurang Berkas</button>"+
-   "<button class='btn-kecil btn-kuning' onclick=\"ubahStatus('"+k+"','Diproses')\">Diproses</button>"+
-   "<button class='btn-kecil' onclick=\"ubahStatus('"+k+"','Selesai')\">Selesai</button>"+
-   "<button class='btn-kecil btn-wa' onclick=\"waWarga('"+k+"')\">WA Warga</button>"+
-   "<button class='btn-kecil btn-abu' onclick=\"cetakSurat('"+k+"')\">Cetak Surat</button></td></tr>";}).join("")+"</table>":
-  "<p>Belum ada pengajuan contoh.</p>";
- document.getElementById("daftarAduan").innerHTML=pengaduan.length?
-  pengaduan.map(a=>"<p style='border-bottom:1px solid #eee;padding:8px 0'><b>"+a.kategori+"</b> - "+a.nama+"<br>"+a.isi+"<br><span class='badge'>"+a.status+"</span></p>").join(""):
-  "<p>Belum ada pengaduan contoh.</p>";
- document.getElementById("ubahStok").innerHTML=produk.map((p,i)=>
-  "<p style='padding:6px 0;border-bottom:1px solid #eee'>"+p.nama+" - stok <b>"+p.stok+"</b> "+
-  "<button class='btn-kecil' onclick='ubahStokProduk("+i+",1)'>+1</button>"+
-  "<button class='btn-kecil btn-abu' onclick='ubahStokProduk("+i+",-1)'>-1</button></p>").join("");
-}
-function hapusContoh(){if(confirm("Hapus semua data contoh?")){
- pengajuan={};pengaduan=[];bookingAlat=[];penilaian=[];survei=[];
- simpan();ringkasanSurvei();tampilProduk();tampilKades();}}
-tampilBerkas();
-tampilProduk();
-tampilTransparansi();
-tampilSoal();
 </script>
 </body>
 </html>
