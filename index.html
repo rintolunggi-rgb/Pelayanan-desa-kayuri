@@ -2,117 +2,217 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pelayanan Desa Kayuri</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Desa Kayuri Digital</title>
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#f1f8e9;color:#222}
-header{background:#2e7d32;color:#fff;padding:22px 16px;text-align:center}
-header h1{margin:0;font-size:27px}
-nav{display:flex;flex-wrap:wrap;gap:8px;padding:12px;justify-content:center}
-nav button{background:#fff;border:2px solid #2e7d32;color:#2e7d32;padding:11px 14px;border-radius:20px;font-size:16px;font-weight:bold}
-nav button.aktif{background:#2e7d32;color:#fff}
-.kotak{background:#fff;margin:14px;padding:18px;border-radius:14px;font-size:18px;line-height:1.6}
-.kotak h2{margin-top:0;color:#2e7d32}
-.tombol{display:block;text-align:center;color:#fff;padding:17px;margin:12px 0;border-radius:12px;font-size:20px;font-weight:bold;text-decoration:none}
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;margin:0;background:#eef6ee;color:#222;padding-bottom:82px}
+header{background:linear-gradient(135deg,#1b5e20,#43a047);color:#fff;padding:24px 18px;border-radius:0 0 24px 24px}
+header h1{margin:0;font-size:28px}header p{margin:6px 0 0;font-size:16px}
+.jam{background:#fff;margin:-12px 14px 4px;padding:12px;border-radius:14px;text-align:center;box-shadow:0 2px 8px #0002;position:relative}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:14px}
+.menu{background:#dff0df;border:0;border-radius:16px;padding:16px 3px;font-size:13px;font-weight:bold;color:#1b5e20}
+.menu span{display:block;font-size:31px;margin-bottom:6px}
+.kotak{background:#fff;margin:14px;padding:18px;border-radius:18px;font-size:17px;line-height:1.6;box-shadow:0 2px 8px #0001}
+.kotak h2{margin:0 0 10px;color:#1b5e20;font-size:23px}
+.tombol{display:block;text-align:center;color:#fff;padding:16px;margin:12px 0;border-radius:30px;font-size:19px;font-weight:bold;text-decoration:none}
 .hijau{background:#2e7d32}.wa{background:#25D366}.biru{background:#1565c0}.oranye{background:#ef6c00}
+.langkah{background:#a5d6a7;border-radius:30px;padding:15px 18px;margin:10px 0;font-weight:bold;color:#144d18}
+.langkah b{background:#2e7d32;color:#fff;border-radius:50%;padding:4px 10px;margin-right:10px}
+.produk{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kartu{background:#fff;border-radius:14px;padding:12px;box-shadow:0 2px 8px #0001}
+.gambar{font-size:52px;text-align:center;background:#e8f5e9;border-radius:12px;padding:16px}
+.harga{color:#2e7d32;font-weight:bold;font-size:18px}
 .halaman{display:none}.halaman.tampil{display:block}
-footer{text-align:center;padding:20px;font-size:15px;color:#555}
+.kembali{background:#dff0df;border:0;padding:10px 16px;border-radius:20px;font-weight:bold;color:#1b5e20;margin:14px 14px 0;font-size:16px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;box-shadow:0 -2px 10px #0002}
+nav button{flex:1;background:none;border:0;padding:8px 1px;font-size:12px;color:#555}
+nav button span{display:block;font-size:22px}
+nav button.aktif{color:#1b5e20;font-weight:bold}
 </style>
 </head>
 <body>
-
 <header>
-<h1>Pelayanan Desa Kayuri</h1>
-<p>Pengajuan surat bisa dari HP, tidak perlu datang dulu ke kantor desa</p>
+<p>Selamat datang di</p>
+<h1>🏡 Desa Kayuri Digital</h1>
+<p>Nikmati pelayanan desa melalui genggamanmu</p>
 </header>
-
-<nav id="menu"></nav>
+<div class="jam">🕗 <b>Jam pelayanan:</b> Senin - Jumat, 08.00 - 17.00</div>
 <div id="isi"></div>
-<footer>Pemerintah Desa Kayuri<br>Jam pelayanan: Senin - Jumat, pukul 08.00 - 17.00</footer>
+<nav id="bawah"></nav>
 
 <script>
-// ===== GANTI 4 BARIS INI SAJA =====
-const WA_KANTOR = "62812xxxxxxx";
-const LINK_FORM_SURAT = "LINK_FORMULIR_PENGAJUAN";
-const LINK_FORM_PENGADUAN = "LINK_FORMULIR_PENGADUAN";
-const LINK_FORM_SURVEI = "LINK_FORMULIR_SURVEI";
-// =================================
+// ===== GANTI 4 BARIS INI DENGAN DATA ASLI =====
+const WA_KANTOR="62812xxxxxxx";
+const LINK_FORM_SURAT="LINK_FORMULIR_PENGAJUAN";
+const LINK_FORM_PENGADUAN="LINK_FORMULIR_PENGADUAN";
+const LINK_FORM_SURVEI="LINK_FORMULIR_SURVEI";
+// =============================================
 
-const HALAMAN = [
-["Beranda", `
- <div class="kotak"><h2>Selamat Datang</h2>
- <p>Ini website pelayanan Desa Kayuri. Warga bisa mengajukan surat dari HP, melihat jadwal dan pengumuman, info bantuan, BUMDes, alsintan, UMKM dan harga tani, menyampaikan pengaduan, dan mengisi survei kepuasan.</p>
- <p><b>Jam pelayanan kantor desa:</b><br>Senin sampai Jumat, pukul 08.00 sampai 17.00</p></div>`],
-
-["Ajukan Surat", `
- <div class="kotak"><h2>Ajukan Surat</h2>
- <p>Baca syaratnya dulu, foto persyaratannya dari rumah, lalu isi formulir dan upload fotonya. Tidak perlu bawa berkas lagi ke kantor desa.</p>
- <ul>
- <li><b>Semua surat pada umumnya:</b> foto KK dan KTP</li>
- <li><b>Perubahan KK:</b> foto KTP dan KK</li>
- <li><b>Keterangan kelahiran:</b> surat Puskesmas, nama orang tua, foto KK dan KTP orang tua</li>
- <li><b>Surat kematian:</b> foto KTP dan surat keterangan RT</li>
- </ul>
- <a class="tombol hijau" href="${LINK_FORM_SURAT}" target="_blank">Isi Formulir Pengajuan Surat</a>
- <p>Pengajuan diperiksa oleh Kaur Pem dan Ibu Sekretaris. Bukti pengajuan dan kabar surat selesai dikirim lewat WhatsApp.</p></div>`],
-
-["Jadwal & Pengumuman", `
- <div class="kotak"><h2>Jadwal dan Pengumuman</h2>
- <p><b>Pelayanan kantor desa:</b> Senin - Jumat, 08.00 - 17.00</p>
- <p>Jadwal posyandu, pembagian bantuan, dan pengumuman desa diisi oleh Ibu Sekretaris dan Operator.</p>
- <p><i>Belum ada pengumuman baru.</i></p></div>`],
-
-["Dana & Bantuan", `
- <div class="kotak"><h2>Dana dan Bantuan</h2>
- <p>Info dana desa dan bantuan yang sedang berjalan untuk warga Desa Kayuri diumumkan di sini dan di menu Jadwal & Pengumuman.</p>
- <p>Warga yang merasa berhak menerima bantuan tetapi belum terdaftar, silakan sampaikan lewat menu Pengaduan atau WhatsApp kantor desa.</p></div>`],
-
-["BUMDes", `
- <div class="kotak"><h2>BUMDes Desa Kayuri</h2>
- <p>Unit usaha BUMDes dan layanannya untuk warga diumumkan di sini.</p>
- <p>Untuk bertanya dan memesan layanan BUMDes, hubungi WhatsApp kantor desa.</p></div>`],
-
-["Alsintan", `
- <div class="kotak"><h2>Alsintan</h2>
- <p>Alat dan mesin pertanian milik desa yang bisa disewa warga, beserta tarif sewanya, diumumkan di sini.</p>
- <p>Untuk memesan alsintan, hubungi WhatsApp kantor desa, sebutkan alatnya dan tanggal pakainya.</p></div>`],
-
-["UMKM & Harga Tani", `
- <div class="kotak"><h2>UMKM dan Harga Tani</h2>
- <p>Produk UMKM warga Desa Kayuri dan harga hasil tani terbaru diumumkan di sini secara berkala oleh Operator.</p>
- <p>Warga yang mau produknya ditampilkan, sampaikan ke kantor desa lewat WhatsApp.</p></div>`],
-
-["Pengaduan", `
- <div class="kotak"><h2>Pengaduan Warga</h2>
- <p>Sampaikan keluhan, laporan, atau usulan untuk Pemerintah Desa Kayuri lewat formulir ini.</p>
- <a class="tombol oranye" href="${LINK_FORM_PENGADUAN}" target="_blank">Isi Formulir Pengaduan</a></div>`],
-
-["Survei Kepuasan", `
- <div class="kotak"><h2>Survei Kepuasan</h2>
- <p>Bantu kami memperbaiki pelayanan. Isi survei kepuasan sesudah Bapak/Ibu selesai dilayani.</p>
- <a class="tombol biru" href="${LINK_FORM_SURVEI}" target="_blank">Isi Survei Kepuasan</a></div>`],
-
-["Hubungi Kantor Desa", `
- <div class="kotak"><h2>Hubungi Kantor Desa</h2>
- <p>Jam pelayanan: Senin - Jumat, pukul 08.00 - 17.00</p>
- <a class="tombol wa" href="https://wa.me/${WA_KANTOR}?text=Salam%2C%20saya%20warga%20Desa%20Kayuri%2C%20mau%20bertanya%20tentang%20pelayanan%20desa." target="_blank">WhatsApp Kantor Desa</a></div>`],
+const PRODUK=[
+["🌽","Jagung Kering","Rp5.000/kg","Dusun ..."],
+["🥥","Kelapa","Rp3.000/buah","Dusun ..."],
+["🍌","Pisang","Rp15.000/tandan","Dusun ..."],
+["🧺","Produk UMKM Warga","Hubungi penjual","Dusun ..."]
+];
+const BERITA=[
+["Kegiatan Desa Kayuri","Tanggal ...","Berita kegiatan desa ditulis di sini oleh Ibu Sekretaris dan Operator."]
 ];
 
-const menu = document.getElementById("menu");
-const isi = document.getElementById("isi");
-HALAMAN.forEach(function(h, i){
-  const b = document.createElement("button");
-  b.textContent = h[0];
-  b.onclick = function(){ tampil(i); };
-  menu.appendChild(b);
-  const d = document.createElement("div");
-  d.className = "halaman";
-  d.innerHTML = h[1];
+const wa=t=>"https://wa.me/"+WA_KANTOR+"?text="+encodeURIComponent(t);
+
+const produkHtml=PRODUK.map(p=>
+`<div class="kartu"><div class="gambar">${p[0]}</div><b>${p[1]}</b>
+<div class="harga">${p[2]}</div><small>${p[3]}</small>
+<a class="tombol wa" href="${wa('Salam, saya mau beli '+p[1]+' di e-Pasar Desa Kayuri.')}">Beli via WA</a></div>`).join("");
+
+const beritaHtml=BERITA.map(b=>
+`<div class="kotak"><h2>📰 ${b[0]}</h2><small>${b[1]}</small><p>${b[2]}</p>
+<a class="tombol wa" href="${wa('Berita Desa Kayuri: '+b[0])}">Bagikan ke WhatsApp</a></div>`).join("");
+
+const HALAMAN=[
+["🏠","Home",
+`<div class="grid" id="grid"></div>
+<div class="kotak"><h2>📢 Pengumuman</h2><p>Belum ada pengumuman baru. Jadwal posyandu dan pembagian bantuan diumumkan di sini.</p></div>
+${beritaHtml}`],
+
+["🛒","e-Pasar",
+`<div class="kotak"><h2>🛒 E-Pasar Desa</h2>
+<p>Kategori: Sembako • Rumah Tangga • Pertanian • UMKM</p>
+<div class="produk">${produkHtml}</div>
+<a class="tombol hijau" href="${wa('Salam, saya mau produk saya dijual di e-Pasar Desa Kayuri.')}">Jual Produk Saya</a></div>`],
+
+["📄","Layanan",
+`<div class="kotak"><h2>Layanan Desa</h2>
+<p><b>Buat permintaan layanan pertamamu</b></p>
+<div class="langkah"><b>1</b>Pilih jenis surat yang dibuat</div>
+<div class="langkah"><b>2</b>Isi form surat dan upload foto persyaratan</div>
+<div class="langkah"><b>3</b>Surat diproses Kaur Pem dan Ibu Sekretaris</div>
+<ul>
+<li><b>Semua surat:</b> foto KK dan KTP</li>
+<li><b>Perubahan KK:</b> foto KTP dan KK</li>
+<li><b>Keterangan kelahiran:</b> surat Puskesmas, nama orang tua, foto KK dan KTP orang tua</li>
+<li><b>Surat kematian:</b> foto KTP dan surat keterangan RT</li>
+</ul>
+<a class="tombol hijau" href="${LINK_FORM_SURAT}">Buat Surat</a>
+<p>Bukti pengajuan dan kabar surat selesai dikirim lewat WhatsApp.</p></div>`],
+
+["📰","Berita",beritaHtml],
+
+["👤","Akun",
+`<div class="kotak"><h2>👤 Hubungi Kantor Desa</h2>
+<p>Jam pelayanan: Senin - Jumat, 08.00 - 17.00</p>
+<a class="tombol wa" href="${wa('Salam, saya warga Desa Kayuri, mau bertanya tentang pelayanan desa.')}">WhatsApp Kantor Desa</a>
+<a class="tombol biru" href="${LINK_FORM_SURVEI}">Survei Kepuasan</a></div>`],
+
+["📎","Upload Syarat",
+`<div class="kotak"><h2>📎 Upload Persyaratan Surat</h2>
+<p>Sebelum isi formulir, siapkan foto persyaratannya dulu:</p>
+<ul>
+<li><b>Foto KK</b> yang jelas, semua tulisan terbaca</li>
+<li><b>Foto KTP</b> yang jelas, tidak silau</li>
+<li><b>Kelahiran:</b> tambah foto surat Puskesmas</li>
+<li><b>Kematian:</b> tambah foto surat RT</li>
+</ul>
+<p>Cara uploadnya: tekan tombol Buat Surat di menu Layanan, isi nama dan keperluan, di pertanyaan terakhir tekan <b>Tambahkan file</b>, pilih foto KK dan KTP dari galeri HP, tunggu sampai fotonya terkirim, baru tekan Kirim.</p>
+<p>Foto buram akan diminta foto ulang oleh petugas lewat WhatsApp.</p>
+<a class="tombol hijau" href="${LINK_FORM_SURAT}">Buat Surat dan Upload Syarat</a>
+<a class="tombol wa" href="${wa('Salam, saya kesulitan upload foto persyaratan surat, mohon dibantu.')}">Kesulitan Upload? Tanya Petugas</a></div>`],
+
+["🔎","Lacak Surat",
+`<div class="kotak"><h2>🔎 Lacak Pengajuan Surat</h2>
+<p>Sudah mengajukan surat dan mau tahu sudah selesai atau belum? Tanya petugas lewat WhatsApp, sebutkan nama dan tanggal pengajuannya.</p>
+<a class="tombol wa" href="${wa('Salam, saya mau tanya status pengajuan surat saya. Nama: ... Tanggal mengajukan: ...')}">Tanya Status Surat</a></div>`],
+
+["🏡","Profil Desa",
+`<div class="kotak"><h2>🏡 Profil Desa Kayuri</h2>
+<p>Profil, sejarah, dan perangkat Desa Kayuri ditampilkan di sini.</p></div>`],
+
+["📣","Pengaduan",
+`<div class="kotak"><h2>📣 Pengaduan Desa</h2>
+<p>Sampaikan keluhan, laporan, atau usulan untuk Pemerintah Desa Kayuri.</p>
+<a class="tombol oranye" href="${LINK_FORM_PENGADUAN}">Isi Formulir Pengaduan</a></div>`],
+
+["☎️","No Telp Penting",
+`<div class="kotak"><h2>☎️ Nomor Telepon Penting</h2>
+<p>Nomor kantor desa, Puskesmas, Polsek, dan nomor darurat ditulis di sini.</p>
+<a class="tombol wa" href="${wa('Salam, saya butuh nomor telepon penting Desa Kayuri.')}">Tanya via WhatsApp</a></div>`],
+
+["💰","Anggaran",
+`<div class="kotak"><h2>💰 Penggunaan Anggaran</h2>
+<p>Dana desa, penggunaannya, dan info bantuan diumumkan di sini secara terbuka untuk warga.</p></div>`],
+
+["🗳️","Cek DPT",
+`<div class="kotak"><h2>🗳️ Cek DPT</h2>
+<p>Cek terdaftar sebagai pemilih di situs resmi KPU.</p>
+<a class="tombol biru" href="https://cekdptonline.kpu.go.id">Cek DPT Online KPU</a></div>`],
+
+["🎁","Cek Bansos",
+`<div class="kotak"><h2>🎁 Cek Bansos</h2>
+<p>Cek bantuan sosial di situs resmi Kementerian Sosial.</p>
+<a class="tombol biru" href="https://cekbansos.kemensos.go.id">Cek Bansos Kemensos</a></div>`],
+
+["🏪","BUMDes",
+`<div class="kotak"><h2>🏪 BUMDes Cahaya Yuri Jaya</h2>
+<p>Unit usaha BUMDes untuk warga Desa Kayuri.</p>
+<a class="tombol wa" href="${wa('Salam, saya mau bertanya tentang BUMDes Cahaya Yuri Jaya.')}">Tanya via WhatsApp</a></div>`],
+
+["🚜","Alsintan",
+`<div class="kotak"><h2>🚜 Daftar Alsintan</h2>
+<p>Alat pertanian desa yang bisa disewa warga beserta tarifnya ditulis di sini.</p>
+<a class="tombol wa" href="${wa('Salam, saya mau sewa alsintan. Alatnya: ... Tanggal pakai: ...')}">Pesan Alsintan via WhatsApp</a></div>`],
+
+["🌾","Harga Tani",
+`<div class="kotak"><h2>🌾 Harga Hasil Tani</h2>
+<p>Harga terbaru diumumkan Operator di sini.</p>
+<p>🌽 Jagung kering: Rp5.000/kg<br>🥥 Kelapa: Rp3.000/buah<br>🍌 Pisang: Rp15.000/tandan</p>
+<p><i>Harga contoh, diganti harga asli Kayuri oleh Operator.</i></p></div>`],
+
+["📅","Jadwal",
+`<div class="kotak"><h2>📅 Jadwal dan Pengumuman</h2>
+<p><b>Kantor desa:</b> Senin - Jumat, 08.00 - 17.00</p>
+<p>Jadwal posyandu, pembagian bantuan, dan kegiatan desa diisi oleh Ibu Sekretaris dan Operator.</p></div>`],
+
+["🖼️","Galeri Desa",
+`<div class="kotak"><h2>🖼️ Galeri Desa Kayuri</h2>
+<p>Foto kegiatan desa, pembangunan, dan acara warga ditampilkan di sini oleh Operator.</p></div>`]
+];
+
+const isi=document.getElementById("isi");
+const bawah=document.getElementById("bawah");
+
+HALAMAN.forEach(function(h,i){
+  const d=document.createElement("div");
+  d.className="halaman";
+  d.innerHTML=(i>4?'<button class="kembali" onclick="tampil(0)">← Kembali</button>':"")+h[2];
   isi.appendChild(d);
 });
+
+const grid=document.getElementById("grid");
+HALAMAN.forEach(function(h,i){
+  if(i<5&&i!==2)return;
+  const b=document.createElement("button");
+  b.className="menu";
+  b.innerHTML="<span>"+h[0]+"</span>"+h[1];
+  b.onclick=function(){tampil(i);};
+  grid.appendChild(b);
+});
+
+[0,1,2,3,4].forEach(function(i){
+  const b=document.createElement("button");
+  b.innerHTML="<span>"+HALAMAN[i][0]+"</span>"+HALAMAN[i][1];
+  b.onclick=function(){tampil(i);};
+  b.dataset.i=i;
+  bawah.appendChild(b);
+});
+
 function tampil(i){
-  document.querySelectorAll(".halaman").forEach(function(d,j){ d.classList.toggle("tampil", i===j); });
-  document.querySelectorAll("#menu button").forEach(function(b,j){ b.classList.toggle("aktif", i===j); });
+  document.querySelectorAll(".halaman").forEach(function(d,j){
+    d.classList.toggle("tampil",i===j);
+  });
+  document.querySelectorAll("#bawah button").forEach(function(b){
+    b.classList.toggle("aktif",Number(b.dataset.i)===i);
+  });
   window.scrollTo(0,0);
 }
 tampil(0);
