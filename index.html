@@ -2,139 +2,120 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pelayanan Desa Kayuri</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f4f8f4;color:#222}
-header{background:#0a6b2d;color:#fff;padding:18px;text-align:center}
-header h1{font-size:21px}
-nav{display:flex;gap:8px;overflow:auto;padding:10px;background:#fff;position:sticky;top:0}
-nav a{text-decoration:none;background:#e8f5e9;color:#0a6b2d;padding:8px 14px;border-radius:20px;font-size:13px;font-weight:bold;white-space:nowrap}
-section{padding:16px;max-width:900px;margin:auto}
-.card{background:#fff;border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.07)}
-.card h3{color:#0a6b2d;margin-bottom:8px}
-input,select,textarea{width:100%;padding:11px;border:1px solid #ddd;border-radius:8px;margin:6px 0}
-button,.tombol{display:block;width:100%;padding:13px;background:#0a6b2d;color:#fff;border:none;border-radius:8px;font-weight:bold;cursor:pointer;margin-top:8px;text-align:center;text-decoration:none}
-.btn-wa{background:#25d366;color:#000}
-.badge{background:#ffc107;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:bold}
-table{width:100%;border-collapse:collapse;font-size:13px}
-td,th{border:1px solid #ddd;padding:8px;text-align:left}
-th{background:#0a6b2d;color:#fff}
-footer{background:#0a2e18;color:#fff;text-align:center;padding:18px;font-size:13px}
+body{font-family:Arial,sans-serif;margin:0;background:#f1f8e9;color:#222}
+header{background:#2e7d32;color:#fff;padding:22px 16px;text-align:center}
+header h1{margin:0;font-size:27px}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:12px;justify-content:center}
+nav button{background:#fff;border:2px solid #2e7d32;color:#2e7d32;padding:11px 14px;border-radius:20px;font-size:16px;font-weight:bold}
+nav button.aktif{background:#2e7d32;color:#fff}
+.kotak{background:#fff;margin:14px;padding:18px;border-radius:14px;font-size:18px;line-height:1.6}
+.kotak h2{margin-top:0;color:#2e7d32}
+.tombol{display:block;text-align:center;color:#fff;padding:17px;margin:12px 0;border-radius:12px;font-size:20px;font-weight:bold;text-decoration:none}
+.hijau{background:#2e7d32}.wa{background:#25D366}.biru{background:#1565c0}.oranye{background:#ef6c00}
+.halaman{display:none}.halaman.tampil{display:block}
+footer{text-align:center;padding:20px;font-size:15px;color:#555}
 </style>
 </head>
 <body>
-<header><h1>🏡 PELAYANAN DESA KAYURI</h1><p>Kantor Desa &amp; BUMDes Cahaya Yuri Jaya</p></header>
-<nav>
-<a href="#jadwal">Jadwal</a><a href="#surat">Ajukan Surat</a><a href="#lacak">Lacak</a>
-<a href="#transparansi">Dana &amp; Bantuan</a><a href="#bumdes">BUMDes</a>
-<a href="#alsintan">Alsintan</a><a href="#umkm">UMKM &amp; Harga Tani</a>
-<a href="#pengaduan">Pengaduan</a><a href="#survei">Survei Kepuasan</a>
-</nav>
 
-<section id="jadwal"><div class="card">
-<h3>📢 Pengumuman &amp; Jadwal Layanan</h3>
-<table>
-<tr><th>Layanan</th><th>Hari &amp; Jam</th></tr>
-<tr><td>Surat-menyurat</td><td>Senin - Jumat, 08.00 - 14.00 WITA</td></tr>
-<tr><td>Posyandu</td><td>Senin pertama tiap bulan, 08.00, Balai Desa</td></tr>
-<tr><td>Pembagian bantuan</td><td>Sesuai pengumuman, bawa KTP &amp; KK asli</td></tr>
-<tr><td>BUMDes</td><td>Senin - Sabtu, 08.00 - 15.00 WITA</td></tr>
-</table>
-<p style="margin-top:8px">Pengajuan surat bisa diisi dari HP kapan saja. Petugas memproses pada jam layanan. Surat selesai diambil di kantor desa, bawa KTP asli.</p>
-</div></section>
+<header>
+<h1>Pelayanan Desa Kayuri</h1>
+<p>Pengajuan surat bisa dari HP, tidak perlu datang dulu ke kantor desa</p>
+</header>
 
-<section id="surat"><div class="card">
-<h3>✍️ Ajukan Surat dari HP</h3>
-<p>Tekan tombol hijau di bawah, isi nama, nomor WhatsApp, dusun, jenis surat, dan keperluan, lalu tekan Kirim.</p>
-<p style="margin-top:8px">Sesudah terkirim, petugas desa mengirim bukti nomor pengajuan ke WhatsApp Anda, contoh P001. Simpan nomor itu untuk bertanya status surat.</p>
-<a class="tombol" href="https://docs.google.com/forms/d/e/1FAIpQLScmCpZXX68v_ovlIb-xPlGAc3oj6yif50XwTzD3FJtOs3140w/viewform?usp=header" target="_blank">Isi Formulir Pengajuan Surat</a>
-<p style="font-size:12px;margin-top:8px">Siapkan KK dan KTP. Petugas akan menghubungi lewat WhatsApp kalau berkas kurang.</p>
-</div></section>
-
-<section id="lacak"><div class="card">
-<h3>🔎 Lacak Surat Saya</h3>
-<p>Status surat ditanyakan ke petugas desa lewat WhatsApp, sebutkan nomor pengajuan Anda, contoh P001, dan nama lengkap.</p>
-<p style="margin-top:8px">Kalau surat sudah selesai, petugas mengirim pesan WhatsApp: silakan ambil di kantor desa, bawa KTP asli.</p>
-</div></section>
-
-<section id="transparansi"><div class="card">
-<h3>🔍 Transparansi Dana Desa</h3>
-<p><span class="badge">ANGKA CONTOH</span> Angka resmi diisi perangkat desa sesudah ada izin Kepala Desa.</p>
-</div>
-<div class="card">
-<h3>🤲 Info Bantuan</h3>
-<table>
-<tr><th>Bantuan</th><th>Jadwal &amp; Syarat</th></tr>
-<tr><td>BLT Dana Desa</td><td>Sesuai pengumuman, bawa KTP &amp; KK asli</td></tr>
-<tr><td>Bantuan Pangan</td><td>Di balai desa, bawa KTP asli</td></tr>
-<tr><td>Posyandu &amp; PMT</td><td>Senin pertama tiap bulan</td></tr>
-</table>
-</div></section>
-
-<section id="bumdes"><div class="card">
-<h3>🌾 BUMDes Cahaya Yuri Jaya</h3>
-<p>Produk: beras, beras jagung, dedak padi, dedak jagung, pupuk, telur. Harga dan stok tanya langsung ke pengurus BUMDes.</p>
-<select id="produk">
-<option>Beras 10 Kg</option><option>Beras Jagung 10 Kg</option>
-<option>Dedak Padi 1 Karung</option><option>Dedak Jagung 1 Karung</option>
-<option>Pupuk 1 Sak</option><option>Telur 1 Rak</option>
-</select>
-<input id="jumlah" type="number" value="1" min="1">
-<button class="btn-wa" onclick="pesanBUMDes()">Pesan Lewat WhatsApp BUMDes</button>
-</div></section>
-
-<section id="alsintan"><div class="card">
-<h3>🚜 Booking Sewa Alsintan &amp; Angkutan</h3>
-<select id="alat">
-<option>Traktor</option><option>Mesin Perontok Padi</option><option>Pompa Air</option>
-<option>Mesin Giling Jagung</option><option>Jasa Angkutan</option>
-</select>
-<input id="tanggal" type="date">
-<input id="lokasi" placeholder="Lokasi sawah / tujuan angkutan">
-<button class="btn-wa" onclick="booking()">Booking Lewat WhatsApp</button>
-</div></section>
-
-<section id="umkm"><div class="card">
-<h3>🌾 Harga Hasil Tani &amp; UMKM Kayuri</h3>
-<p>Harga gabah, jagung pipil, beras, telur, dan dedak diumumkan pengurus BUMDes. UMKM desa bisa didaftarkan lewat WhatsApp BUMDes: nama usaha, jualan apa, nomor WhatsApp.</p>
-<button class="btn-wa" onclick="daftarUMKM()">Daftarkan UMKM Saya</button>
-</div></section>
-
-<section id="pengaduan"><div class="card">
-<h3>🛠️ Pengaduan Warga</h3>
-<input id="namaAduan" placeholder="Nama lengkap">
-<select id="kategori">
-<option>Jalan rusak</option><option>Lampu jalan mati</option><option>Air bersih</option>
-<option>Keamanan</option><option>Lainnya</option>
-</select>
-<textarea id="isiAduan" placeholder="Tulis lokasi dan keluhannya"></textarea>
-<button class="btn-wa" onclick="aduan()">Kirim Pengaduan Lewat WhatsApp</button>
-</div></section>
-
-<section id="survei"><div class="card">
-<h3>🗳️ Survei Kepuasan Masyarakat</h3>
-<p>Survei tanpa nama diadakan berkala oleh kantor desa. Warga melihat ringkasan hasilnya, rincian lengkapnya untuk bahan perbaikan perangkat desa.</p>
-</div></section>
-
-<footer>Pelayanan Desa Kayuri<br>Kayuri Taat Pajak, Kayuri Maju!</footer>
+<nav id="menu"></nav>
+<div id="isi"></div>
+<footer>Pemerintah Desa Kayuri<br>Jam pelayanan: Senin - Jumat, pukul 08.00 - 17.00</footer>
 
 <script>
-const WA_BUMDES="6281327958306";
-function kirimWA(pesan){window.open("https://wa.me/"+WA_BUMDES+"?text="+encodeURIComponent(pesan),"_blank");}
-function pesanBUMDes(){kirimWA("Halo BUMDes Cahaya Yuri Jaya, saya mau pesan "+document.getElementById("produk").value+" x "+document.getElementById("jumlah").value);}
-function booking(){
- let t=document.getElementById("tanggal").value;
- if(!t){alert("Pilih tanggal dulu");return;}
- kirimWA("Halo BUMDes, saya mau booking "+document.getElementById("alat").value+" tanggal "+t+", lokasi: "+document.getElementById("lokasi").value);
+// ===== GANTI 4 BARIS INI SAJA =====
+const WA_KANTOR = "62812xxxxxxx";
+const LINK_FORM_SURAT = "LINK_FORMULIR_PENGAJUAN";
+const LINK_FORM_PENGADUAN = "LINK_FORMULIR_PENGADUAN";
+const LINK_FORM_SURVEI = "LINK_FORMULIR_SURVEI";
+// =================================
+
+const HALAMAN = [
+["Beranda", `
+ <div class="kotak"><h2>Selamat Datang</h2>
+ <p>Ini website pelayanan Desa Kayuri. Warga bisa mengajukan surat dari HP, melihat jadwal dan pengumuman, info bantuan, BUMDes, alsintan, UMKM dan harga tani, menyampaikan pengaduan, dan mengisi survei kepuasan.</p>
+ <p><b>Jam pelayanan kantor desa:</b><br>Senin sampai Jumat, pukul 08.00 sampai 17.00</p></div>`],
+
+["Ajukan Surat", `
+ <div class="kotak"><h2>Ajukan Surat</h2>
+ <p>Baca syaratnya dulu, foto persyaratannya dari rumah, lalu isi formulir dan upload fotonya. Tidak perlu bawa berkas lagi ke kantor desa.</p>
+ <ul>
+ <li><b>Semua surat pada umumnya:</b> foto KK dan KTP</li>
+ <li><b>Perubahan KK:</b> foto KTP dan KK</li>
+ <li><b>Keterangan kelahiran:</b> surat Puskesmas, nama orang tua, foto KK dan KTP orang tua</li>
+ <li><b>Surat kematian:</b> foto KTP dan surat keterangan RT</li>
+ </ul>
+ <a class="tombol hijau" href="${LINK_FORM_SURAT}" target="_blank">Isi Formulir Pengajuan Surat</a>
+ <p>Pengajuan diperiksa oleh Kaur Pem dan Ibu Sekretaris. Bukti pengajuan dan kabar surat selesai dikirim lewat WhatsApp.</p></div>`],
+
+["Jadwal & Pengumuman", `
+ <div class="kotak"><h2>Jadwal dan Pengumuman</h2>
+ <p><b>Pelayanan kantor desa:</b> Senin - Jumat, 08.00 - 17.00</p>
+ <p>Jadwal posyandu, pembagian bantuan, dan pengumuman desa diisi oleh Ibu Sekretaris dan Operator.</p>
+ <p><i>Belum ada pengumuman baru.</i></p></div>`],
+
+["Dana & Bantuan", `
+ <div class="kotak"><h2>Dana dan Bantuan</h2>
+ <p>Info dana desa dan bantuan yang sedang berjalan untuk warga Desa Kayuri diumumkan di sini dan di menu Jadwal & Pengumuman.</p>
+ <p>Warga yang merasa berhak menerima bantuan tetapi belum terdaftar, silakan sampaikan lewat menu Pengaduan atau WhatsApp kantor desa.</p></div>`],
+
+["BUMDes", `
+ <div class="kotak"><h2>BUMDes Desa Kayuri</h2>
+ <p>Unit usaha BUMDes dan layanannya untuk warga diumumkan di sini.</p>
+ <p>Untuk bertanya dan memesan layanan BUMDes, hubungi WhatsApp kantor desa.</p></div>`],
+
+["Alsintan", `
+ <div class="kotak"><h2>Alsintan</h2>
+ <p>Alat dan mesin pertanian milik desa yang bisa disewa warga, beserta tarif sewanya, diumumkan di sini.</p>
+ <p>Untuk memesan alsintan, hubungi WhatsApp kantor desa, sebutkan alatnya dan tanggal pakainya.</p></div>`],
+
+["UMKM & Harga Tani", `
+ <div class="kotak"><h2>UMKM dan Harga Tani</h2>
+ <p>Produk UMKM warga Desa Kayuri dan harga hasil tani terbaru diumumkan di sini secara berkala oleh Operator.</p>
+ <p>Warga yang mau produknya ditampilkan, sampaikan ke kantor desa lewat WhatsApp.</p></div>`],
+
+["Pengaduan", `
+ <div class="kotak"><h2>Pengaduan Warga</h2>
+ <p>Sampaikan keluhan, laporan, atau usulan untuk Pemerintah Desa Kayuri lewat formulir ini.</p>
+ <a class="tombol oranye" href="${LINK_FORM_PENGADUAN}" target="_blank">Isi Formulir Pengaduan</a></div>`],
+
+["Survei Kepuasan", `
+ <div class="kotak"><h2>Survei Kepuasan</h2>
+ <p>Bantu kami memperbaiki pelayanan. Isi survei kepuasan sesudah Bapak/Ibu selesai dilayani.</p>
+ <a class="tombol biru" href="${LINK_FORM_SURVEI}" target="_blank">Isi Survei Kepuasan</a></div>`],
+
+["Hubungi Kantor Desa", `
+ <div class="kotak"><h2>Hubungi Kantor Desa</h2>
+ <p>Jam pelayanan: Senin - Jumat, pukul 08.00 - 17.00</p>
+ <a class="tombol wa" href="https://wa.me/${WA_KANTOR}?text=Salam%2C%20saya%20warga%20Desa%20Kayuri%2C%20mau%20bertanya%20tentang%20pelayanan%20desa." target="_blank">WhatsApp Kantor Desa</a></div>`],
+];
+
+const menu = document.getElementById("menu");
+const isi = document.getElementById("isi");
+HALAMAN.forEach(function(h, i){
+  const b = document.createElement("button");
+  b.textContent = h[0];
+  b.onclick = function(){ tampil(i); };
+  menu.appendChild(b);
+  const d = document.createElement("div");
+  d.className = "halaman";
+  d.innerHTML = h[1];
+  isi.appendChild(d);
+});
+function tampil(i){
+  document.querySelectorAll(".halaman").forEach(function(d,j){ d.classList.toggle("tampil", i===j); });
+  document.querySelectorAll("#menu button").forEach(function(b,j){ b.classList.toggle("aktif", i===j); });
+  window.scrollTo(0,0);
 }
-function daftarUMKM(){kirimWA("Halo, saya mau daftarkan UMKM saya di aplikasi Desa Kayuri. Nama usaha: , jualan: , nomor WA: ");}
-function aduan(){
- let n=document.getElementById("namaAduan").value.trim(),isi=document.getElementById("isiAduan").value.trim();
- if(!n||!isi){alert("Isi nama dan pengaduannya dulu");return;}
- kirimWA("Pengaduan warga Desa Kayuri. Nama: "+n+". Kategori: "+document.getElementById("kategori").value+". Isi: "+isi);
-}
+tampil(0);
 </script>
 </body>
 </html>
